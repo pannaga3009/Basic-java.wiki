@@ -22,7 +22,7 @@ import java.util.Scanner;
 	System.out.println("enter the account no");
 	Accno = input.nextInt();
 	System.out.println("enter the name");
-	String name = input.next();
+	 name = input.next();
 	System.out.println("enter phone no");
 	pno = input.nextLong();
 	System.out.println("enter the intial balance");
