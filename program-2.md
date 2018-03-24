@@ -45,10 +45,14 @@ public  abstract class Shirt {
 
 }
  class Formalshirt extends Shirt {
+ 
+ public boolean has_full_sleeves;
+ public boolean has_stripes = true;
 
-    public boolean has_full_sleeves;
-    public boolean has_stripes;
-
+    Formalshirt(){
+    System.out.print("has stripes : \t" +has_stripes);
+    System.out.print("\n has_full_sleeves : \t" + has_full_sleeves);
+}
 //add functions if needed
 
 }
