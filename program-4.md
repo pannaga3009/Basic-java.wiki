@@ -4,6 +4,46 @@ If a student registers above 30 credits for the semester, the method should thro
 Create another package called „ResultPackage‟ which displays the grade for the subject registered for particular semester and the SGPA .If the SGPA is in invalid format throw NumberFormatException also if SGPA is above 10 then throws an InvalidSGPA user-defined exception.
 In the StudentPackage , collect the marks of all the subjects in 4 semesters and calculate SGPA and CGPA.
 
+
+Interface to get the details 
+
+```java
+package StudentPackage;
+import java.util.Scanner;
+
+public  interface Student {
+    public void getnames();
+    public void getbranch();
+}
+class Details implements Student {
+    String name;
+    String branch;
+    Scanner input = new Scanner(System.in);
+
+
+    public void getnames() {
+        System.out.println("Enter the name of the student");
+        name = input.next();
+    }
+
+    public void getbranch() {
+        System.out.println("Enter the branch");
+        branch = input.next();
+    }
+
+
+    public static void main(String arg[]) {
+        Student obj = new Details();
+        obj.getnames();
+        obj.getbranch();
+    }
+
+
+}
+
+
+```
+
 Student package
 
 ```java
