@@ -60,7 +60,7 @@ import java.util.*;
 public class MissedCallDir {
     public static void main(String[] args) {
 
-        int count = 1;
+        int count = 1; //either 0 0r 1
         Scanner sc = new Scanner(System.in);
         Calendar c = Calendar.getInstance();
         HashMap<Integer, Phone> myphone = new HashMap<Integer, Phone>();
