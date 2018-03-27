@@ -130,6 +130,18 @@ public class Results extends Exception {
         double cgpa;
 
         Scanner console = new Scanner(System.in);
+   
+        System.out.println("================================================================");
+        System.out.println("Please enter the number of credits of the subject 1 (A number)");
+        credit1 = console.nextDouble();
+        System.out.println("Please enter the number of credits of the subject 2 (A number)");
+        credit2 = console.nextDouble();
+        System.out.println("Please enter the number of credits of the subject 3 (A number)");
+        credit3 = console.nextDouble();
+        System.out.println("Please enter the number of credits of the subject 4 (A number)");
+        credit4 = console.nextDouble();
+        System.out.println("================================================================");
+        
         System.out.println("enter marks1");
         marks1 = console.nextDouble();
 
