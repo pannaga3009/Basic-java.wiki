@@ -68,11 +68,11 @@ public class MissedCallDir {
         myphone.put(2, new Phone(9666666,"MONI"));
         myphone.put(3, new Phone(8755555,"MEHAA"));
         myphone.put(4, new Phone(9122222,"UZZI"));
-        myphone.put(5, new Phone(1222333,"PANS"));
+        myphone.put(5, new Phone(1222331,"PRIVATE"));
         myphone.put(6, new Phone(1200033,"VASAVI"));
         myphone.put(7, new Phone(1226543,"AISHU"));
         myphone.put(8, new Phone(12761133,"ANI"));
-        myphone.put(9, new Phone(1222333,"PANS"));
+        myphone.put(9, new Phone(1222330,"PRIVATE"));
         myphone.put(10, new Phone(1002333,"SHWE"));
 
 
