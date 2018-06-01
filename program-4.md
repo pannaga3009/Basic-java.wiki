@@ -15,6 +15,10 @@ public  interface Student {
     public void getnames();
     public void getbranch();
 }
+```
+
+//Details.java
+```java
 class Details implements Student {
     String name;
     String branch;
@@ -30,44 +34,39 @@ class Details implements Student {
         System.out.println("Enter the branch");
         branch = input.next();
     }
-
-
-    public static void main(String arg[]) {
-        Student obj = new Details();
-        obj.getnames();
-        obj.getbranch();
-    }
-
-
 }
-
-
 ```
 
 Student package
 
 ```java
-package StudentPackage;
 
+package Studentpackage;
 import java.util.Scanner;
 
 
 
-public class RegisterStudent extends Exception {
-  public static void main(String[] args)
+public class RegisterStudent extends Exception implements Student {
+  /**
+	 * 
+	 */
+	private static final long serialVersionUID = 1L;
+private static Scanner console;
+
+public static void main(String[] args)
   {
-      String grade = "";
+   
 
       double credit1;
       double credit2;
       double credit3;
       double credit4;
       double totalCredits=0;
-      double totPts=0;
-      double gpa;
-
-
-    Scanner console = new Scanner (System.in);
+    
+      Student obj = new Details();
+      obj.getnames();
+      obj.getbranch();
+      console = new Scanner (System.in);
     System.out.println("Please enter the number of credits of the subject 1 (A number)");
     credit1 = console.nextDouble();
     System.out.println("Please enter the number of credits of the subject 2 (A number)");
@@ -81,8 +80,11 @@ public class RegisterStudent extends Exception {
     totalCredits = credit1+credit2+credit3+credit4;
     System.out.println("total credits registered is "+totalCredits);
       try{
-          boolean b = totalCredits > 30;
+    	 boolean b;
+		if( b = totalCredits > 30)
+    	 {
           throw new RegisterStudent();
+    	 }
       }catch(RegisterStudent e)
       {
           System.out.println("Should not exceed 30 credits - Creditlimit");
@@ -94,6 +96,18 @@ public class RegisterStudent extends Exception {
 
 
   }
+
+@Override
+public void getnames() {
+	// TODO Auto-generated method stub
+	
+}
+
+@Override
+public void getbranch() {
+	// TODO Auto-generated method stub
+	
+}
 }
 
 ```
